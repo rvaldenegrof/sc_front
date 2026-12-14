@@ -1,29 +1,51 @@
 # sc_front
 
-This template should help get you started developing with Vue 3 in Vite.
+> Front-end en Vue 3 + Vite.
 
-## Recommended IDE Setup
+## Descripción
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Aplicación front-end construida sobre la plantilla base de **Vue 3 con Vite**. Sirve como punto de partida para una SPA con composición de componentes y recarga en caliente.
 
-## Customize configuration
+## Stack
 
-See [Vite Configuration Reference](https://vitejs.dev/config/).
+- Vue 3
+- Vite
+- JavaScript
 
-## Project Setup
+## Requisitos
 
-```sh
+- Node.js 18 o superior
+
+## Instalación y uso
+
+```bash
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
+npm run dev          # http://localhost:5173
 npm run build
+npm run preview
 ```
+
+## Estructura del proyecto
+
+```
+.vscode/
+    extensions.json
+public/
+    favicon.ico
+src/
+    assets/
+    components/
+    App.vue
+    main.js
+.gitignore
+index.html
+jsconfig.json
+package-lock.json
+package.json
+README.md
+vite.config.js
+```
+
+## Notas
+
+- IDE recomendado: VS Code + Volar (con Vetur deshabilitado).
